@@ -1,10 +1,8 @@
 """/start, /help and access control."""
 from __future__ import annotations
 
-from aiogram.filters import Command, CommandStart, StateFilter
-
 from aiogram import F, Router
-from aiogram.filters import Command, CommandStart
+from aiogram.filters import Command, CommandStart, StateFilter
 from aiogram.types import Message
 from sqlalchemy import select
 
